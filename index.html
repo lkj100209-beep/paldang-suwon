@@ -13,7 +13,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%230f1d2c'/%3E%3Ctext x='32' y='43' font-size='30' text-anchor='middle' fill='%23e9c77b' font-family='serif'%3E팔%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Jua&family=Gowun+Dodum&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Restaurant","name":"팔당냉면 수원정자점","servesCuisine":"냉면, 한식","telephone":"0507-1419-8804","priceRange":"₩₩","image":"hero.jpg",
@@ -27,7 +27,7 @@
   --ink:#0f1d2c; --ink2:#18293b; --ice:#eaf2f6; --ice2:#d7e6ee; --paper:#f8f5ef;
   --brass:#c69a4a; --brass2:#e9c77b; --red:#c63b2c; --text:#1d232b; --muted:#5f6b76;
   --radius:18px; --max:1160px;
-  --serif:'Noto Serif KR',serif; --sans:'Pretendard',-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;
+  --serif:'Jua','Pretendard',sans-serif; --sans:'Gowun Dodum','Pretendard',-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
@@ -220,6 +220,16 @@ footer .links a:hover{color:var(--brass2)}
   .mbar svg{width:17px;height:17px}
   section{padding:72px 0}
 }
+/* 귀여운 글씨체 */
+h1,h2,h3,h4,.logo b,.logo .mark,.price,.stats b,.price-tag b,.rank b,.rank strong,.rv-count,.rv-count b,.phonebox .tel,footer b,.pillar .num,
+.btn,.callbtn,.menu,.mbar a,.card .tag,.eyebrow,.badge,.row span:last-child,.info dt,.mapbtns a,.rank span,.stats span,.price-tag small{font-family:'Jua','Pretendard',sans-serif;font-weight:400}
+.eyebrow{letter-spacing:.12em;font-size:14px}
+h1{letter-spacing:0}
+h2{letter-spacing:0}
+body{font-size:16.5px}
+.lead{font-size:18px}
+.card h3{font-size:23px}
+.hero h1{line-height:1.25}
 .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
 .reveal.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
